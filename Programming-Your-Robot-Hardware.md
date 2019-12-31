@@ -53,7 +53,7 @@ public class RobotMap {
 }
 ~~~~
 
-### **RobotHardware Example 
+### RobotHardware Example 
 
 ~~~~
 public class RobotHardware {
