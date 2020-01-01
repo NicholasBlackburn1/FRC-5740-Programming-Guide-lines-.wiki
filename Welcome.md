@@ -1,4 +1,4 @@
-# Trogenators Robot Project File Structure
+# Trogenators Robot Project Usage guidlines
 
 ## _Release 1.0_
 
