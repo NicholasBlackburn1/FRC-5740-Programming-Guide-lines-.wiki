@@ -14,6 +14,7 @@ code any way you would like, as long as you can understand the structure and eff
                     test/ # in this folder here lies the robot test mode ( this mode is used to test your robot)
 
                 Components/ # Different components of the robot (IE: Robot hardware, Commands and Subsystems)
+                    dataCollection/ # Were Shuffleboard and data logging is located
 
                     hardware/ #RobotMap and RobotHardware are located here
 
